@@ -1,0 +1,6 @@
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaEntidades\bin\Debug\CapaEntidades.dll
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaEntidades\bin\Debug\CapaEntidades.pdb
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaEntidades\obj\Debug\CapaEntidades.csproj.AssemblyReference.cache
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaEntidades\obj\Debug\CapaEntidades.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaEntidades\obj\Debug\CapaEntidades.dll
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaEntidades\obj\Debug\CapaEntidades.pdb

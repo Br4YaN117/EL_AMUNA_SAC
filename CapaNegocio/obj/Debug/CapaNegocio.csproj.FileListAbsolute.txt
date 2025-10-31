@@ -1,0 +1,11 @@
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaNegocio\bin\Debug\CapaNegocio.dll
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaNegocio\bin\Debug\CapaNegocio.pdb
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaNegocio\bin\Debug\CapaDatos.dll
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaNegocio\bin\Debug\CapaEntidades.dll
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaNegocio\bin\Debug\CapaDatos.pdb
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaNegocio\bin\Debug\CapaEntidades.pdb
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaNegocio\obj\Debug\CapaNegocio.csproj.AssemblyReference.cache
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaNegocio\obj\Debug\CapaNegocio.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaNegocio\obj\Debug\CapaNego.81B9D119.Up2Date
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaNegocio\obj\Debug\CapaNegocio.dll
+C:\Users\LENOVO\OneDrive\Documentos\VS\Solucion_ELAMUNA\CapaNegocio\obj\Debug\CapaNegocio.pdb

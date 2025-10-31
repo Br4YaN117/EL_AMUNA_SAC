@@ -1,0 +1,485 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Solucion_ELAMUNA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07836248-3034-40A5-A390-18BF3EFE39C5}|PruebasConsola\\PruebasConsola.csproj|c:\\solucion_elamuna\\pruebasconsola\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07836248-3034-40A5-A390-18BF3EFE39C5}|PruebasConsola\\PruebasConsola.csproj|solutionrelative:pruebasconsola\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|C:\\Solucion_ELAMUNA\\capadatos\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|C:\\Solucion_ELAMUNA\\capadatos\\clientedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\clientedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6CB369-995B-4CA6-A3FB-6C7651AC0391}|CapaNegocio\\CapaNegocio.csproj|C:\\Solucion_ELAMUNA\\capanegocio\\seguimientoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6CB369-995B-4CA6-A3FB-6C7651AC0391}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\seguimientoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6CB369-995B-4CA6-A3FB-6C7651AC0391}|CapaNegocio\\CapaNegocio.csproj|C:\\Solucion_ELAMUNA\\capanegocio\\autenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6CB369-995B-4CA6-A3FB-6C7651AC0391}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\autenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6CB369-995B-4CA6-A3FB-6C7651AC0391}|CapaNegocio\\CapaNegocio.csproj|C:\\Solucion_ELAMUNA\\capanegocio\\asignacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6CB369-995B-4CA6-A3FB-6C7651AC0391}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\asignacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6CB369-995B-4CA6-A3FB-6C7651AC0391}|CapaNegocio\\CapaNegocio.csproj|C:\\Solucion_ELAMUNA\\capanegocio\\cotizacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6CB369-995B-4CA6-A3FB-6C7651AC0391}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\cotizacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6CB369-995B-4CA6-A3FB-6C7651AC0391}|CapaNegocio\\CapaNegocio.csproj|C:\\Solucion_ELAMUNA\\capanegocio\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6CB369-995B-4CA6-A3FB-6C7651AC0391}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6CB369-995B-4CA6-A3FB-6C7651AC0391}|CapaNegocio\\CapaNegocio.csproj|C:\\Solucion_ELAMUNA\\capanegocio\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6CB369-995B-4CA6-A3FB-6C7651AC0391}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|C:\\Solucion_ELAMUNA\\capadatos\\seguimientodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\seguimientodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|C:\\Solucion_ELAMUNA\\capadatos\\cotizaciondao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\cotizaciondao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|C:\\Solucion_ELAMUNA\\capadatos\\rutadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\rutadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|C:\\Solucion_ELAMUNA\\capadatos\\usuariodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\usuariodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|C:\\Solucion_ELAMUNA\\capadatos\\asignaciondao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\asignaciondao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|C:\\Solucion_ELAMUNA\\capadatos\\vehiculodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\vehiculodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|C:\\Solucion_ELAMUNA\\capadatos\\transportistadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\transportistadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|C:\\Solucion_ELAMUNA\\capadatos\\pedidodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4130B1EC-31A1-4B0F-82AF-41CDCB2FA01E}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\pedidodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|C:\\Solucion_ELAMUNA\\capaentidades\\respuestaoperacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\respuestaoperacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|C:\\Solucion_ELAMUNA\\capaentidades\\comprobanteventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\comprobanteventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|C:\\Solucion_ELAMUNA\\capaentidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|C:\\Solucion_ELAMUNA\\capaentidades\\incidencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\incidencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|C:\\Solucion_ELAMUNA\\capaentidades\\seguimientopedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\seguimientopedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|C:\\Solucion_ELAMUNA\\capaentidades\\asignacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\asignacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|C:\\Solucion_ELAMUNA\\capaentidades\\ruta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\ruta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|C:\\Solucion_ELAMUNA\\capaentidades\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|C:\\Solucion_ELAMUNA\\capaentidades\\transportista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\transportista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|C:\\Solucion_ELAMUNA\\capaentidades\\cotizacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\cotizacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|C:\\Solucion_ELAMUNA\\capaentidades\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|C:\\Solucion_ELAMUNA\\capaentidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83EEF2C3-8BDC-430F-B861-A4912B0A2055}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\PruebasConsola\\Program.cs",
+              "RelativeDocumentMoniker": "PruebasConsola\\Program.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\PruebasConsola\\Program.cs",
+              "RelativeToolTip": "PruebasConsola\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:35:55.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SeguimientoService.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaNegocio\\SeguimientoService.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\SeguimientoService.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaNegocio\\SeguimientoService.cs",
+              "RelativeToolTip": "CapaNegocio\\SeguimientoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:20:34.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AutenticationService.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaNegocio\\AutenticationService.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\AutenticationService.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaNegocio\\AutenticationService.cs",
+              "RelativeToolTip": "CapaNegocio\\AutenticationService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwCgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:20:10.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AsignacionService.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaNegocio\\AsignacionService.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\AsignacionService.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaNegocio\\AsignacionService.cs",
+              "RelativeToolTip": "CapaNegocio\\AsignacionService.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAgwHsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:19:31.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CotizacionService.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaNegocio\\CotizacionService.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\CotizacionService.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaNegocio\\CotizacionService.cs",
+              "RelativeToolTip": "CapaNegocio\\CotizacionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:18:36.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PedidoService.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaNegocio\\PedidoService.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\PedidoService.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaNegocio\\PedidoService.cs",
+              "RelativeToolTip": "CapaNegocio\\PedidoService.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAqwJwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:17:53.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SeguimientoDAO.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaDatos\\SeguimientoDAO.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\SeguimientoDAO.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaDatos\\SeguimientoDAO.cs",
+              "RelativeToolTip": "CapaDatos\\SeguimientoDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:15:56.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CotizacionDAO.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaDatos\\CotizacionDAO.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\CotizacionDAO.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaDatos\\CotizacionDAO.cs",
+              "RelativeToolTip": "CapaDatos\\CotizacionDAO.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAwwHwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:15:24.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RutaDAO.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaDatos\\RutaDAO.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\RutaDAO.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaDatos\\RutaDAO.cs",
+              "RelativeToolTip": "CapaDatos\\RutaDAO.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAwF0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:14:50.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UsuarioDAO.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaDatos\\UsuarioDAO.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\UsuarioDAO.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaDatos\\UsuarioDAO.cs",
+              "RelativeToolTip": "CapaDatos\\UsuarioDAO.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAcwEwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:14:08.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AsignacionDAO.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaDatos\\AsignacionDAO.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\AsignacionDAO.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaDatos\\AsignacionDAO.cs",
+              "RelativeToolTip": "CapaDatos\\AsignacionDAO.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAiwFcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:13:33.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VehiculoDAO.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaDatos\\VehiculoDAO.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\VehiculoDAO.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaDatos\\VehiculoDAO.cs",
+              "RelativeToolTip": "CapaDatos\\VehiculoDAO.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAQwFQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:12:49.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TransportistaDAO.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaDatos\\TransportistaDAO.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\TransportistaDAO.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaDatos\\TransportistaDAO.cs",
+              "RelativeToolTip": "CapaDatos\\TransportistaDAO.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAuwGMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:12:15.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PedidoDAO.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaDatos\\PedidoDAO.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\PedidoDAO.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaDatos\\PedidoDAO.cs",
+              "RelativeToolTip": "CapaDatos\\PedidoDAO.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAwwNsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:11:38.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClienteDAO.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaDatos\\ClienteDAO.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\ClienteDAO.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaDatos\\ClienteDAO.cs",
+              "RelativeToolTip": "CapaDatos\\ClienteDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:10:50.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RespuestaOperacion.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaEntidades\\RespuestaOperacion.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\RespuestaOperacion.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaEntidades\\RespuestaOperacion.cs",
+              "RelativeToolTip": "CapaEntidades\\RespuestaOperacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:07:33.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ComprobanteVenta.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaEntidades\\ComprobanteVenta.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\ComprobanteVenta.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaEntidades\\ComprobanteVenta.cs",
+              "RelativeToolTip": "CapaEntidades\\ComprobanteVenta.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwCsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:07:01.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Usuario.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\Usuario.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Usuario.cs",
+              "RelativeToolTip": "CapaEntidades\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:06:23.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Incidencia.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Incidencia.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\Incidencia.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Incidencia.cs",
+              "RelativeToolTip": "CapaEntidades\\Incidencia.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:05:51.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SeguimientoPedido.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaEntidades\\SeguimientoPedido.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\SeguimientoPedido.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaEntidades\\SeguimientoPedido.cs",
+              "RelativeToolTip": "CapaEntidades\\SeguimientoPedido.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA8wCEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:05:12.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Asignacion.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Asignacion.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\Asignacion.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Asignacion.cs",
+              "RelativeToolTip": "CapaEntidades\\Asignacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:04:24.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Ruta.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Ruta.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\Ruta.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Ruta.cs",
+              "RelativeToolTip": "CapaEntidades\\Ruta.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA8wCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:03:48.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\Vehiculo.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Vehiculo.cs",
+              "RelativeToolTip": "CapaEntidades\\Vehiculo.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAswDMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:03:09.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Transportista.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Transportista.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\Transportista.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Transportista.cs",
+              "RelativeToolTip": "CapaEntidades\\Transportista.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAywDMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:02:32.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Cotizacion.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Cotizacion.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\Cotizacion.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Cotizacion.cs",
+              "RelativeToolTip": "CapaEntidades\\Cotizacion.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA5wDwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:01:39.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Pedido.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\Pedido.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Pedido.cs",
+              "RelativeToolTip": "CapaEntidades\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T21:59:43.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClienteService.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaNegocio\\ClienteService.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\ClienteService.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaNegocio\\ClienteService.cs",
+              "RelativeToolTip": "CapaNegocio\\ClienteService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwIsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T21:53:31.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConexionBD.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaDatos\\ConexionBD.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\ConexionBD.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaDatos\\ConexionBD.cs",
+              "RelativeToolTip": "CapaDatos\\ConexionBD.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T21:50:50.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Cliente.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\Cliente.cs",
+              "ToolTip": "C:\\Solucion_ELAMUNA\\CapaEntidades\\Cliente.cs",
+              "RelativeToolTip": "CapaEntidades\\Cliente.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T21:42:23.903Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
